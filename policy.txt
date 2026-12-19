@@ -1,10 +1,10 @@
 TDP1
-issued=20261218
-rule.IN=key
-rule.VTD=key
-rule.PTD=key
+issued=20261219
+rule.IN=until:20270318
+rule.VTD=until:20270318
+rule.PTD=until:20270318
 rule.*=key
-revoked=
-msg=
+revoked=762B-3F41-61FD-EC37
+msg=Xin lỗi
 ---SIG---
-RMIP8xDIT67PE6RAHvn/y89pwyFfbJ8LW4GWaS5KbIqMGTpXDuzMx7byN+wDHzTZJhoElIOVR3Csexg3nYLkNufbV6I9jeIwEj+GznNLaeHnDZ4mAYXaxZbM9IRX3IocwsbPxWrBVcJJi7m7WM4xY27mAz+7oSrd/tm+mJSMY3/m4kTQar7CvTc8U3frWlyywlizQCf25ZlsW/bjSZ4XMi8kp3s3wZsExk4B1p8RjA3Fml0JLN6y4VIVgE1qAxcuSqWzP2RdEZWhSNObEskGZ1P3lmf+qZn4TRNbpS+jaA0I9zI81iWKOGM0eaCKll5UVmRr8OUnd1nIbqXkPak9Ww==
+ud4zb6qbjh6VDEVf1ORHQ2zJkjQpyHfxcWT9hQF2ziffJpGYTqenqGt0N9wQ2kVf8A5LMWPWFptWhxLR5X3BtdcFrOT42KNpJj/icj36dMPrrVeZryPK2wKfhAOg3j8XwEawlbkA4qp4Rb5HcW5KhGcugQz1c2u2gv3IVqT+bEVBb9oHmTfe+ZGcf/rhOsUgX2/QKjKC5FhWLZzeb6APOCdLTCuWrjB+JfB3IH6TeKZD6pfmcP9fQoc8NwxVf6WGpikWhbOJKA+WAnyQuh+tr3wZ8+GHXGDI5doPoFFB3Ek7Ynhg/Y+jinUnjXHy+beEidhbcAQTeqrqt408KUG7Vw==
